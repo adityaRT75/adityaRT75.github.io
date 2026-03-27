@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Aditya Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+        <h2>Aditya</h2>
+        <div>
+            <a href="#">Home</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <h1>Hi, I'm Aditya</h1>
+        <p>BSc CS Student | Future Data Analyst</p>
+
+        <button onclick="document.getElementById('projects').scrollIntoView()">
+            View My Work
+        </button>
+
+        <br><br>
+
+        <a href="https://www.linkedin.com/in/aditya-tribhuwan-687712276" target="_blank" class="linkedin-btn">
+            Connect on LinkedIn
+        </a>
+    </div>
+
+    <!-- Projects Section -->
+    <div class="section" id="projects">
+        <h2>Projects</h2>
+
+        <div class="card">
+            <h3>Student Analyzer</h3>
+            <p>Python project for analyzing student performance</p>
+            <a href="https://github.com/adityaRT75/student-performance-analyzer" target="_blank">
+                View Project
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>My Resume</h3>
+            <p>View or download my professional resume</p>
+
+            <!-- View -->
+            <a href="resume.pdf" target="_blank">View Resume</a>
+
+            <br>
+
+            <!-- Download -->
+            <a href="resume.pdf" download>Download Resume</a>
+        </div>
+
+    </div>
+
+    <!-- Contact Section -->
+    <div class="section" id="contact">
+        <h2>Contact</h2>
+        <p>Email: tribhuwanaditya2004@gmail.com</p>
+    </div>
+
+</body>
+</html>
